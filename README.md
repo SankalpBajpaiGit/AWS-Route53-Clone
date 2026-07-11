@@ -156,3 +156,21 @@ erDiagram
    npm run dev
    ```
 4. Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+---
+
+## Docker Setup Instructions
+
+Alternatively, you can run the entire stack (both frontend and backend) inside containerized environments using Docker and Docker Compose.
+
+### Running with Docker Compose
+From the root project directory:
+1. Build and launch the services:
+   ```bash
+   docker-compose up --build
+   ```
+2. The services will start:
+   - **Frontend**: [http://localhost:3000](http://localhost:3000)
+   - **Backend**: [http://localhost:8000](http://localhost:8000)
+3. SQLite database persistence is maintained through the named volume `backend-db` defined in `docker-compose.yml`.
+
